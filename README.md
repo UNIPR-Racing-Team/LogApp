@@ -4,7 +4,7 @@
   - Caricamento/ Cancellazione DBC
   - Visualizzazione Grafici
   - Esportazione
-  - Consigli / Possibili Errori
+  - Consigli
 
 # Setup: 
 L'applicazione usa uno script python per estrarre i dati dal blf, quindi per eseguirla correttamente serve installare python e le seguenti librerie
